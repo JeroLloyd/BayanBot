@@ -1,0 +1,14 @@
+{"query": "What are the requirements for a clearance?", "intent": "clearance_reqs", "style": "formal", "expected_retrieval_topic": "clearance"}
+{"query": "ano po kailangan para sa clearance?", "intent": "clearance_reqs", "style": "vernacular", "expected_retrieval_topic": "clearance"}
+{"query": "reqs 4 clearance", "intent": "clearance_reqs", "style": "sms", "expected_retrieval_topic": "clearance"}
+{"query": "how get brgy clearance for work", "intent": "clearance_reqs", "style": "formal", "expected_retrieval_topic": "clearance"}
+{"query": "magkano bayad sa clearance?", "intent": "clearance_reqs", "style": "vernacular", "expected_retrieval_topic": "clearance"}
+{"query": "Is the doctor available today?", "intent": "health_sched", "style": "formal", "expected_retrieval_topic": "health"}
+{"query": "may doktor ba ngayon?", "intent": "health_sched", "style": "vernacular", "expected_retrieval_topic": "health"}
+{"query": "sched ng checkup", "intent": "health_sched", "style": "sms", "expected_retrieval_topic": "health"}
+{"query": "what time is the vaccination drive?", "intent": "health_sched", "style": "formal", "expected_retrieval_topic": "health"}
+{"query": "kailan bakuna ni baby", "intent": "health_sched", "style": "vernacular", "expected_retrieval_topic": "health"}
+{"query": "I want to file a noise complaint.", "intent": "complaint", "style": "formal", "expected_retrieval_topic": "complaint"}
+{"query": "reklamo ko kapitbahay ko ang ingay", "intent": "complaint", "style": "vernacular", "expected_retrieval_topic": "complaint"}
+{"query": "pa blotter po away", "intent": "complaint", "style": "sms", "expected_retrieval_topic": "complaint"}
+{"query": "how to file case in lupon", "intent": "complaint", "style": "formal", "expected_retrieval_topic": "complaint"}
